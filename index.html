@@ -957,7 +957,7 @@
 
     /* ===== IN / XUẤT PDF: A3 ĐỨNG CÓ MÀU – BIỂU MẪU ĐẠI DŨNG (khối in duy nhất) ===== */
     @media print {
-      @page { size: A3 portrait; margin: 10mm 10mm 11mm 10mm; }
+      @page { size: A3 portrait; margin: 10mm 10mm 11mm 10mm; @bottom-right { content: "Trang " counter(page) "/" counter(pages); font: 8pt Arial, sans-serif; color: #475569; } }
       *, *::before, *::after {
         -webkit-print-color-adjust: exact !important;
         print-color-adjust: exact !important;
