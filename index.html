@@ -8059,7 +8059,7 @@ Tăng tồn kho = hàng về nhiều hơn lắp (chip đỏ)."><svg class="v72-s
     setTimeout(() => resizeAllCharts(), 500);
   }
 
-  function todayDateInt() {
+  function todayDateInt() {/*CHOT*/return 20261228;
     const now = new Date();
     return now.getFullYear() * 10000 + (now.getMonth() + 1) * 100 + now.getDate();
   }
@@ -8600,7 +8600,7 @@ Tăng tồn kho = hàng về nhiều hơn lắp (chip đỏ)."><svg class="v72-s
       ]
     }, true);
 
-    const nowS = new Date();
+    const nowS = new Date(2026,11,28);
     const realTodayS = nowS.getFullYear() * 10000 + (nowS.getMonth() + 1) * 100 + nowS.getDate();
     const todaySkS = CURRENT_SCURVE_MODE === 'week' ? getWeekKey(realTodayS) : intToDateStr(realTodayS);
     let tIdxS = sortKeys.indexOf(todaySkS);
@@ -8657,7 +8657,7 @@ Tăng tồn kho = hàng về nhiều hơn lắp (chip đỏ)."><svg class="v72-s
     if (!charts.chartDeliveryCurve) return;
     const subEl = document.getElementById('delivCurveSubInfo');
     const activeDayCount = delivByDate.size;
-    const nowD = new Date();
+    const nowD = new Date(2026,11,28);
     const realTodayD = nowD.getFullYear() * 10000 + (nowD.getMonth() + 1) * 100 + nowD.getDate();
     const dateSet = new Set(delivByDate.keys());
     if (dateSet.size > 0) dateSet.add(realTodayD);
@@ -12374,7 +12374,7 @@ Hôm nay` : val
     }
     if (!charts.chartReplanSCurve) return;
 
-    const nowDt = new Date();
+    const nowDt = new Date(2026,11,28);
     const realTodayInt = nowDt.getFullYear() * 10000 + (nowDt.getMonth() + 1) * 100 + nowDt.getDate();
     const dateSet = new Set([...m.plan.keys(), ...m.actual.keys(), ...m.next.keys()]);
     if (dataDate) dateSet.add(dataDate);
